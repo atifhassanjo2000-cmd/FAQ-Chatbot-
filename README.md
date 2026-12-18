@@ -48,6 +48,7 @@ chatbot/engine.py     TF-IDF + cosine similarity engine
 data/faqs.json        FAQ knowledge base
 tests/                pytest suite
 ```
-
+## 🚀 Live Demo
+[Click here to open the FAQ Chatbot](https://erm93hyuhxzxvqlddmgzru.streamlit.app)
 ## Ideas for future work
 Semantic embeddings (sentence-transformers), multilingual support, conversation memory, deployment on Streamlit Community Cloud.
